@@ -1,0 +1,13 @@
+[
+  {"name": "Wireless Mouse", "category": "Electronics", "price": 14.99, "stock": 42},
+  {"name": "Mechanical Keyboard", "category": "Electronics", "price": 59.99, "stock": 0},
+  {"name": "USB-C Cable", "category": "Electronics", "price": 6.5, "stock": 120},
+  {"name": "Laptop Stand", "category": "Accessories", "price": 24.0, "stock": 15},
+  {"name": "Noise Cancelling Headphones", "category": "Electronics", "price": 129.99, "stock": 8},
+  {"name": "Desk Lamp", "category": "Home", "price": 19.5, "stock": 0},
+  {"name": "Webcam 1080p", "category": "Electronics", "price": 34.75, "stock": 27},
+  {"name": "Ergonomic Chair", "category": "Furniture", "price": 189.0, "stock": 3},
+  {"name": "Standing Desk", "category": "Furniture", "price": 349.99, "stock": 0},
+  {"name": "Bluetooth Speaker", "category": "Electronics", "price": 45.0, "stock": 33},
+  {"name": "Phone Charger", "category": "Electronics", "price": 9.99, "stock": 200}
+]
